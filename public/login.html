@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Clínica Veterinária</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-login">
+
+    <div class="login-container">
+
+
+        <h1>Clínica Veterinária</h1>
+        <p class="subtitulo">Sistema de gerenciamento</p>
+
+        <form id="formLogin">
+
+            <label for="usuario">Usuário</label>
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Digite seu usuário"
+                required
+            >
+
+            <label for="senha">Senha</label>
+            <input
+                type="password"
+                id="senha"
+                placeholder="Digite sua senha"
+                required
+            >
+
+            <button type="submit">Entrar</button>
+
+            <p id="mensagem"></p>
+
+        </form>
+
+        <footer>Acesso restrito a funcionários</footer>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

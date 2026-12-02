@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamentos | Clínica Veterinária</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h2>Clínica Veterinária</h2>
+        <a href="index.html" class="botao btn-sair">Voltar</a>
+    </header>
+
+    <main class="container">
+
+        <h1>Gerenciamento de agendamentos</h1>
+
+        <section class="painel">
+
+            <h2 id="tituloForm">Cadastrar agendamento</h2>
+
+            <form id="formAgendamento">
+
+                <input type="hidden" id="idAgendamento">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label for="pet">Pet</label>
+                        <select id="pet" required>
+                            <option value="">Selecione um pet</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="dataHora">Data e horário</label>
+                        <input type="datetime-local"
+                            id="dataHora" required>
+                    </div>
+
+                    <div>
+                        <label for="motivo">Motivo</label>
+                        <input type="text" id="motivo"
+                            maxlength="200" required>
+                    </div>
+
+                    <div>
+                        <label for="status">Status</label>
+
+                        <select id="status" required>
+                            <option value="Agendado">Agendado</option>
+                            <option value="Concluido">Concluído</option>
+                            <option value="Cancelado">Cancelado</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="observacoes">Observações</label>
+                        <textarea id="observacoes" rows="3"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="acoes-form">
+
+                    <button type="submit">Salvar</button>
+
+                    <button type="button" id="btnLimpar"
+                        class="btn-secundario">
+                        Limpar
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+        <section class="painel">
+
+            <h2>Agendamentos cadastrados</h2>
+
+            <div class="tabela-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Pet</th>
+                            <th>Tutor</th>
+                            <th>Data e horário</th>
+                            <th>Motivo</th>
+                            <th>Status</th>
+                            <th>Observações</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaAgendamentos"></tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="agendamentos.js"></script>
+
+</body>
+</html>

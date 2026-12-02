@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pets | Clínica Veterinária</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h2>Clínica Veterinária</h2>
+        <a href="index.html" class="botao btn-sair">Voltar</a>
+    </header>
+
+    <main class="container">
+
+        <h1>Gerenciamento de pets</h1>
+
+        <section class="painel">
+
+            <h2 id="tituloForm">Cadastrar pet</h2>
+
+            <form id="formPet">
+
+                <input type="hidden" id="idPet">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome"
+                            maxlength="100" required>
+                    </div>
+
+                    <div>
+                        <label for="especie">Espécie</label>
+                        <input type="text" id="especie"
+                            maxlength="50" required>
+                    </div>
+
+                    <div>
+                        <label for="raca">Raça</label>
+                        <input type="text" id="raca"
+                            maxlength="50">
+                    </div>
+
+                    <div>
+                        <label for="dataNascimento">Data de nascimento</label>
+                        <input type="date" id="dataNascimento">
+                    </div>
+
+                    <div>
+                        <label for="tutor">Tutor</label>
+                        <select id="tutor" required>
+                            <option value="">Selecione um tutor</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="acoes-form">
+
+                    <button type="submit">Salvar</button>
+
+                    <button type="button" id="btnLimpar"
+                        class="btn-secundario">
+                        Limpar
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+        <section class="painel">
+
+            <h2>Pets cadastrados</h2>
+
+            <div class="tabela-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Espécie</th>
+                            <th>Raça</th>
+                            <th>Nascimento</th>
+                            <th>Tutor</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaPets"></tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="pets.js"></script>
+
+</body>
+</html>
